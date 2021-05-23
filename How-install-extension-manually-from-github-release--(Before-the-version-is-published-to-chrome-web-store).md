@@ -7,5 +7,6 @@
 7. The extension is now ready to use.
 
 ## Installation on android - Kiwi / Yandex browsers
-- Google search how to install unpacked chrome extension on kiwi/yandex browser
+- Google search how to install unpacked chrome extension on kiwi/yandex browser 
+   - One such [video](https://youtu.be/W2WQRkKiczY)
 - Follow the instructions after you download the release from the section above
