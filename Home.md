@@ -10,7 +10,7 @@
 * Chrome Extension Link: https://bit.ly/vaccine-slots
 * Download latest releases from Github before they are released on Chrome Web Store
     - [Releases](https://github.com/sushrut111/cowin-automation-extn/releases)
-    - [How to install from release](https://github.com/sushrut111/cowin-automation-extn/wiki/How-install-extension-manually-from-github-release--(Before-the-version-is-published-to-chrome-web-store))
+    - [How to install from release](https://github.com/sushrut111/cowin-automation-extn/wiki/How-install-extension-manually-from-github-release--on-chrome-desktop)
 * Install Chrome Extension on smartphone:
     - [Install in kiwi browser easily](https://github.com/sushrut111/cowin-automation-extn/wiki/How-install-from-release-on-smartphone)
     - https://youtu.be/b8Avte8BHsk
