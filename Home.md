@@ -1,14 +1,12 @@
 # Welcome
 * Instructions to use the extension: [How to use?](https://github.com/sushrut111/cowin-automation-extn/wiki/Detailed-instructions-on-how-to-use-this-extension)
-* Install extension [here](https://bit.ly/vaccine-slots)
 * Contact for support [here](https://t.me/joinchat/2l17jl8xYRM1NTdl)
 * Credits [here](https://github.com/sushrut111/cowin-automation-extn/wiki/Credits)
 * If this helped you, [consider supporting my work](https://www.buymeacoffee.com/sushrut)
 
 # Links
 
-* Chrome Extension Link: https://bit.ly/vaccine-slots
-* Download latest releases from Github before they are released on Chrome Web Store
+* Download latest releases from Github
     - [Releases](https://github.com/sushrut111/cowin-automation-extn/releases)
     - [How to install from release](https://github.com/sushrut111/cowin-automation-extn/wiki/How-install-extension-manually-from-github-release--on-chrome-desktop)
 * Install Chrome Extension on smartphone:
