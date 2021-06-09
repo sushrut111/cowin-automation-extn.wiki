@@ -1,3 +1,5 @@
+## IMMEDIATELY STOP USING THIS EXTENSION FOR SEARCHING OR BOOKING VACCINE SLOTS ON COWIN PORTAL - BY CONTINUING TO USE IT YOU ARE VIOLATING THE [TERMS OF SERVICE](https://www.cowin.gov.in/terms-condition) PUBLISHED BY MINISTRY OF HEALTH AND FAMILY WELFARE, GOVERNMENT OF INDIA
+
 **BY USING THIS EXTENSION YOU AGREE TO FOLLOWING TERMS. IF YOU DO NOT AGREE TO THESE TERMS, PLEASE DO NOT USE IT**
 
 *Any use of the cowin booking extension for monetary, unethical, or illegal purposes is not permitted. If anyone found to be doing so, they will be responsible for the consequences*
